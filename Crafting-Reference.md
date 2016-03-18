@@ -1,5 +1,5 @@
 Cloth Fiber:  
-![](blob:https://drive.google.com/37e8ec48-3fd6-4dc4-9b52-94b9501f748d)  
+![](https://drive.google.com/file/d/0B7ARp35LwsAXaGlySU9Td1FrY28/view?usp=sharing)
 Mesh:  
 Hand Sieve:  
 Shaker Motor:  
