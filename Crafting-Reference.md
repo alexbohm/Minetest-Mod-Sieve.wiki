@@ -1,3 +1,4 @@
+Please See README for crafting
 Cloth Fiber:  
 Mesh:  
 Hand Sieve:  
